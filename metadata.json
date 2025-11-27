@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Nearbite",
+  "description": "Save food, save money, save the planet. Connects students and locals with surplus food from nearby shops at deep discounts.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
